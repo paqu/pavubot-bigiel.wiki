@@ -1,12 +1,14 @@
 Welcome to the pavubot-bigiel wiki!
 
-ROBOT API
-[on]:
+# ROBOT API
+Lista przedstawia obecnie przyjmowane i emitowane wiadomosci przez robota 'pavubot'
+
+## [on]
 	robot::update_speed_both
 		data.left_motor_speed
 		data.right_motor_speed
 
-	robot:change_camera_angle_to
+	robot::change_camera_angle_to
 		data.camera_angle
 
 	robot::stop
@@ -15,7 +17,7 @@ ROBOT API
 	robot::go_back
 	robot::go_straight
 
-[emit]
+## [emit]
 	server:control:update_distance_sensor_infrared
 		data.distance_sensor_infrared
 			
